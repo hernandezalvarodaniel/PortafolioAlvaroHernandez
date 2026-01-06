@@ -4,79 +4,140 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolio | Desarrollador Web</title>
-    <link rel="stylesheet" href="styles.css" />
+    <title>Portafolio | Desarrollador Full Stack</title>
+
+    <!-- ICONOS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <div class="container">
-        <div class="info">
-            <h1>Hola, soy <span>Alvaro Daniel Hernández</span></h1>
-            <h2>Desarrollador Web FullStack java</h2>
-            <p>
-                Desarrollo aplicaciones y sitios web modernos, enfocados en rendimiento,
-                diseño limpio y buenas prácticas. Me gusta crear soluciones tecnológicas
-                funcionales y visualmente atractivas.
-            </p>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="hero-container">
 
-            <div class="buttons">
-                <a href="cv2.pdf" class="btn btn-primary" target="_blank">Mirar CV</a>
-            </div>
+            <div class="hero-text">
+                <h1>Hola, soy <span>Alvaro Hernández</span></h1>
+                <h2>Desarrollador Web Full Stack</h2>
+                <p>
+                    Desarrollo aplicaciones web modernas, enfocadas en rendimiento,
+                    diseño limpio y buenas prácticas.
+                </p>
 
-            <div class="projects-section">
-                <a href="https://github.com/hernandezalvarodaniel" class="btn btn-secondary" target="_blank">
-                    <i class="bi bi-github"></i> Ver Proyectos
-                </a>
-                <a href="https://www.linkedin.com/in/hernandezalvarodaniel" class="btn btn-secondary" target="_blank">
-                    <i class="bi bi-linkedin"></i> LinkedIn
-                </a>
-            </div>
-
-            <div class="tech-section">
-                <h3>Tecnologías</h3>
-                <div class="tech-cards">
-                    <div class="tech-card">
-                        <img src="html.png" alt="HTML">
-                        <span>HTML</span>
-                    </div>
-                    <div class="tech-card">
-                        <img src="css.png" alt="CSS">
-                        <span>CSS</span>
-                    </div>
-                    <div class="tech-card">
-                        <img src="js.png" alt="JavaScript">
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="tech-card">
-                        <img src="bootstrap.png" alt="Bootstrap">
-                        <span>Bootstrap</span>
-                    </div>
-                    <div class="tech-card">
-                        <img src="java.png" alt="Java">
-                        <span>Java</span>
-                    </div>
-                    <div class="tech-card">
-                        <img src="springboot.png" alt="Spring Boot">
-                        <span>Spring Boot</span>
-                    </div>
-                    <div class="tech-card">
-                        <img src="mysql.png" alt="MySQL">
-                        <span>MySQL</span>
-                    </div>
+                <div class="hero-buttons">
+                    <a href="https://github.com/hernandezalvarodaniel" class="btn btn-secondary" target="_blank">
+                        <i class="bi bi-github"></i> Ver Proyectos
+                    </a>
+                    <a href="https://www.linkedin.com/in/hernandezalvarodaniel" class="btn btn-secondary"
+                        target="_blank">
+                        <i class="bi bi-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="cv2.pdf" class="btn btn-primary">Mirar CV</a>
                 </div>
             </div>
-        </div>
 
-        <div class="photo">
-            <div class="frame">
-                <img src="Foto_Alvaro.png" alt="Foto de perfil">
+            <!-- FOTO CON TILT -->
+            <div class="hero-photo">
+                <figure class="tilted-card-figure glass-profile" data-rotate="12" data-scale="1.15">
+
+                    <div class="tilted-card-mobile-alert">
+                        Efecto disponible en desktop
+                    </div>
+
+                    <div class="tilted-card-inner">
+                        <img src="Foto_Alvaro.png" alt="Foto de perfil" class="tilted-card-img">
+
+                        <div class="tilted-card-overlay">
+                            <p class="tilted-card-demo-text">Full Stack</p>
+                        </div>
+                    </div>
+
+                    <figcaption class="tilted-card-caption">
+                        Tu Nombre
+                    </figcaption>
+
+                </figure>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= TECNOLOGÍAS ================= -->
+    <section class="technologies">
+        <h3>Tecnologías</h3>
+
+        <div class="tech-wrapper">
+            <div class="tech-carousel">
+
+                <!-- Cards -->
+                <div class="tech-card"><img src="html.png"><span>HTML</span></div>
+                <div class="tech-card"><img src="css.png"><span>CSS</span></div>
+                <div class="tech-card"><img src="js.png"><span>JavaScript</span></div>
+                <div class="tech-card"><img src="bootstrap.png"><span>Bootstrap</span></div>
+                <div class="tech-card"><img src="java.png"><span>Java</span></div>
+                <div class="tech-card"><img src="springboot.png"><span>Spring Boot</span></div>
+                <div class="tech-card"><img src="mysql.png"><span>MySQL</span></div>
+
+                <!-- Duplicadas para scroll infinito -->
+                <div class="tech-card"><img src="html.png"><span>HTML</span></div>
+                <div class="tech-card"><img src="css.png"><span>CSS</span></div>
+                <div class="tech-card"><img src="js.png"><span>JavaScript</span></div>
+                <div class="tech-card"><img src="bootstrap.png"><span>Bootstrap</span></div>
+                <div class="tech-card"><img src="java.png"><span>Java</span></div>
+                <div class="tech-card"><img src="springboot.png"><span>Spring Boot</span></div>
+                <div class="tech-card"><img src="mysql.png"><span>MySQL</span></div>
+
             </div>
         </div>
-    </div>
+    </section>
 
-    <script src="scripts.js"></script>
+    <!-- ================= PROYECTOS ================= -->
+    <section class="projects">
+        <h3>Proyectos Destacados</h3>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <img src="velox.jpg" alt="Velox">
+                <div class="project-content">
+                    <h4>Velox – E-commerce de Autos</h4>
+                    <p>E-commerce Full Stack con frontend moderno y backend en Spring Boot.</p>
+                    <span class="stack">HTML · CSS · JS · Bootstrap · Java · Spring Boot · MySQL</span>
+                    <a href="#" class="btn btn-primary">
+                        <i class="bi bi-github"></i> Ver Proyecto
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="ropa.jpg" alt="Venta de Ropa">
+                <div class="project-content">
+                    <h4>Landing Venta de Ropa</h4>
+                    <p>Landing con catálogo interactivo y carrito de compras.</p>
+                    <span class="stack">HTML · CSS · JavaScript</span>
+                    <a href="#" class="btn btn-primary">
+                        <i class="bi bi-github"></i> Ver Proyecto
+                    </a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="nasa.jpg" alt="NASA API">
+                <div class="project-content">
+                    <h4>NASA API Explorer</h4>
+                    <p>Consumo de la API de la NASA para mostrar información diaria.</p>
+                    <span class="stack">HTML · CSS · JavaScript · API REST</span>
+                    <a href="#" class="btn btn-primary">
+                        <i class="bi bi-github"></i> Ver Proyecto
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
